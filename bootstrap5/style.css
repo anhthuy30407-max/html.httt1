@@ -1,0 +1,22 @@
+
+/* Nền trang */
+body {
+    background-color: #f8f9fa;
+}
+
+/* Tiêu đề */
+h2 {
+    color: #0d6efd;
+}
+
+/* Card */
+.card {
+    background-color: white;
+    border: 1px solid #ddd;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Tiêu đề card */
+.card h4 {
+    color: #212529;
+}

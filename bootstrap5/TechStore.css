@@ -1,0 +1,304 @@
+
+/* 1. CAU HINH CHUNG */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f9fb;
+    color: #111827;
+}
+
+.container {
+    width: 90%;
+    max-width: 1140px;
+    margin: auto;
+}
+
+/* 2. MENU */
+.navbar {
+    background: #0d6efd;
+    padding: 15px 0;
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.cart {
+    color: white;
+}
+
+/* 3. BANNER */
+.hero {
+    background: linear-gradient(110deg, #073b8c, #0b57c5, #1677ff);
+    color: white;
+    padding: 80px 0;
+}
+
+.hero-tag {
+    display: inline-block;
+    background: #facc15;
+    color: #111827;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.btn-hero {
+    display: inline-block;
+    background: white;
+    color: #111827;
+    padding: 12px 18px;
+    border-radius: 7px;
+    text-decoration: none;
+}
+
+/* 4. SAN PHAM */
+.products {
+    padding-top: 60px;
+    padding-bottom: 70px;
+}
+
+.section-kicker {
+    color: #1677ff;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.section-header h2 {
+    font-size: 30px;
+}
+
+/* 5. LUOI SAN PHAM */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* 6. THE SAN PHAM */
+.product-card {
+    background: white;
+    border: 1px solid #eef0f4;
+    border-radius: 10px;
+    padding: 14px;
+    box-shadow: 0 2px 8px rgba(15,23,42,0.04);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* 7. O HINH SAN PHAM */
+.product-thumb {
+    height: 180px;
+    position: relative;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: #374151;
+}
+
+.thumb-olive {
+    background: linear-gradient(135deg, #d6d9ce, #aeb59c);
+}
+
+.thumb-slate {
+    background: linear-gradient(135deg, #d7e1ea, #a9b8c7);
+}
+
+.thumb-sand {
+    background: linear-gradient(135deg, #eed5b5, #cfa476);
+}
+
+.thumb-sage {
+    background: linear-gradient(135deg, #d5dfd7, #9db0a2);
+}
+
+.thumb-clay {
+    background: linear-gradient(135deg, #e7c8b8, #c89d88);
+}
+
+.thumb-moss {
+    background: linear-gradient(135deg, #d5d8cf, #a8b19a);
+}
+
+/* 8. NHAN SALE NEW */
+.badge {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    color: white;
+    padding: 4px 9px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.sale {
+    background: #dc3545;
+}
+
+.new {
+    background: #198754;
+}
+
+/* 9. THONG TIN */
+.sku {
+    font-size: 12px;
+    color: #9ca3af;
+    margin-bottom: 6px;
+}
+
+.product-card h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.price {
+    color: #1677ff;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* 10. NUT */
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+.actions button {
+    flex: 1;
+    background: #1677ff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 9px;
+    cursor: pointer;
+}
+
+.actions button:hover {
+    background: #0958d9;
+}
+
+.actions a {
+    border: 1px solid #bfdbfe;
+    color: #1677ff;
+    background: white;
+    border-radius: 6px;
+    padding: 9px 12px;
+    text-decoration: none;
+}
+
+/* 11. FOOTER */
+.footer {
+    background: #073b8c;
+    color: white;
+    padding: 25px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+}
+
+/* 12. MAY TINH BANG */
+@media (max-width: 768px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+
+/* 13. DIEN THOAI */
+@media (max-width: 576px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-content {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .menu {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 50px 0;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .section-header h2 {
+        font-size: 23px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}

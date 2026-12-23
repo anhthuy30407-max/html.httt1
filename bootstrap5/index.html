@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Responsive Grid</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS riêng -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container my-5">
+
+        <h2 class="fw-bold">Responsive grid</h2>
+
+        <p class="text-secondary">
+            1 cột · mobile | 2 cột · sm | 3 cột · lg
+        </p>
+
+        <!-- Chia bố cục thành các cột -->
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+        <!--row: tạo hàng
+                 row-cols-1: man hình < 576x
+                 row-cols-sm-2: 576px< man hinh< 992px
+                 row-cols-lg-3 : man hinh > 992px            
+                 g-4: khỏang cách giữa các cột -->
+            <!-- Card 1 -->
+            <div class="col">
+                <div class="card p-3 rounded-3 h-100">
+
+                    <div>
+                        <span class="badge bg-success">NEW</span>
+                    </div>
+
+                    <h4 class="mt-2">Laptop</h4>
+
+                    <p class="mb-0">Card 1 · p-3</p>
+
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col">
+                <div class="card p-3 rounded-3 h-100">
+
+                    <div>
+                        <span class="badge bg-danger">SALE</span>
+                    </div>
+
+                    <h4 class="mt-2">Tai nghe</h4>
+
+                    <p class="mb-0">Card 2 · rounded</p>
+
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col">
+                <div class="card p-3 rounded-3 h-100">
+
+                    <h4>Phụ kiện</h4>
+
+                    <p class="mb-0">Card 3 · g-3</p>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
